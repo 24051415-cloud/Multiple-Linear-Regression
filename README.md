@@ -1,2 +1,2 @@
 # Multiple-Linear-Regression
-plotting the graphs for linear regression and analysis
+plotting the graphs for Multiple linear regression and analysis
